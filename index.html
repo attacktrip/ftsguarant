@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FTS Guarant - Telegram сделки</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        black: '#000000',
+                        white: '#FFFFFF',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&display=swap');
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #000000;
+            color: #FFFFFF;
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+        }
+        .divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #FFFFFF, transparent);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <div class="flex-1 flex flex-col items-center justify-center px-4 py-12 sm:px-6 lg:px-8">
+        <div class="w-full max-w-md space-y-8 text-center">
+            <!-- Logo and Title -->
+            <div class="mb-12">
+                <h1 class="text-4xl sm:text-5xl font-black tracking-tighter mb-2">FTS GUARANT</h1>
+                <div class="divider w-3/4 mx-auto my-4"></div>
+                <p class="text-lg sm:text-xl font-light opacity-90">
+                    Проводи свои сделки на платформе Telegram <br> безопасно и удобно
+                </p>
+            </div>
+
+            <!-- CTA Button -->
+            <div class="mt-8">
+                <a href="https://t.me/ftsgarant_bot?start1" 
+                   class="btn-glow relative inline-flex items-center justify-center px-8 py-4 border border-white text-base font-bold uppercase tracking-wider rounded-none transition-all duration-300 bg-black text-white hover:bg-white hover:text-black">
+                    Провести сделку
+                    <i data-feather="arrow-right" class="ml-2"></i>
+                </a>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid grid-cols-2 gap-4 mt-16 text-sm">
+                <div class="border border-white p-4 flex flex-col items-center">
+                    <i data-feather="shield" class="w-6 h-6 mb-2"></i>
+                    <span>Безопасность</span>
+                </div>
+                <div class="border border-white p-4 flex flex-col items-center">
+                    <i data-feather="lock" class="w-6 h-6 mb-2"></i>
+                    <span>Гарантия</span>
+                </div>
+                <div class="border border-white p-4 flex flex-col items-center">
+                    <i data-feather="zap" class="w-6 h-6 mb-2"></i>
+                    <span>Скорость</span>
+                </div>
+                <div class="border border-white p-4 flex flex-col items-center">
+                    <i data-feather="check-circle" class="w-6 h-6 mb-2"></i>
+                    <span>Надежность</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-6 text-center text-xs opacity-70">
+        <div class="container mx-auto px-4">
+            <p>© 2023 FTS Guarant. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Simple animation for elements
+        document.addEventListener('DOMContentLoaded', () => {
+            const title = document.querySelector('h1');
+            const cta = document.querySelector('.btn-glow');
+            
+            setTimeout(() => {
+                title.classList.add('opacity-100');
+                cta.classList.add('opacity-100');
+            }, 300);
+            
+            // Initial state
+            title.classList.add('opacity-0', 'transition-opacity', 'duration-1000');
+            cta.classList.add('opacity-0', 'transition-opacity', 'duration-1000', 'delay-300');
+        });
+    </script>
+</body>
+</html>
